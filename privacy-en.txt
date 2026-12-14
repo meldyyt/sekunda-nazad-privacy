@@ -2,7 +2,7 @@ Privacy Policy · Секунда назад · Kerey
 
 Effective 14 December 2026
 
-The game works offline. Your progress and settings stay on your device. The game sends no data to the developer or other companies.
+You can play offline. Progress stays on your device. Starting with version 3.2, the Android app uses Google AdMob for ads.
 
 Which game this covers
 This policy covers «Секунда назад» (A Second Ago), a game by Kerey for Android, and its standalone browser version. The current version has no sign-up, accounts, chat or in-app purchases.
@@ -10,22 +10,34 @@ This policy covers «Секунда назад» (A Second Ago), a game by Kerey
 What stays on your device
 To let you continue, the game saves your level, whether you have started playing, your best results and the stars you earn. It also remembers your sound, music and reduced motion settings.
 
-The game stores these details in local app or browser storage. Moves in the current attempt and the information needed to replay it stay in memory during play. They are never uploaded. Only saved progress and preferences remain after a restart.
+The app or browser saves progress and settings on this device. The moves in your current attempt and the information needed to replay it remain in memory and are never uploaded.
 
-Collection and sharing
-The game does not collect or send personal data off your device. It does not ask for your name, address, contacts, photos, location, camera or microphone. It uses no analytics, trackers, advertising ID or third-party crash reporting.
+What Google receives
+Android version 3.2 and later use the Google Mobile Ads SDK and Google User Messaging Platform when online. Privacy checks and ad requests can start when you open the game, even if you never request a hint.
 
-Game data is never sold. The Android app has no internet permission. The game files and this policy are bundled in the app. Google Play, your operating system and browser handle their own data under their respective policies.
+Google may receive your IP address and estimate your general location. It may also receive information about launches, taps and video views, crash reports, startup time, freezes, energy use, the app set ID and other applicable device or account identifiers.
+
+Google uses these data to deliver and measure ads, analyze usage, diagnose issues and prevent fraud. The ads SDK encrypts data in transit using TLS. Kerey does not sell data or send Google your save, stars or move history. The game does not request access to contacts, photos, precise location, the camera or the microphone.
+
+When ads appear
+An ad may appear after a successful or unsuccessful attempt. You can choose to watch an ad for one hint. The hint stays locked unless Google confirms the reward. You can close the ad and keep playing.
+
+The standalone HTML file and Android versions before 3.2 contain no ad SDKs. Google Play, your operating system and your browser have their own policies.
+
+Children and advertising
+This is a family game. All ad requests use child-directed treatment and a maximum content rating of G. We disable ad personalization and the publisher first-party ID. The app does not request the Android advertising ID permission. We do not ask for a child’s name, age or other details.
+
+A parent or legal guardian should contact us if a child needs help. Please leave children's personal details out of emails.
 
 Retention and deletion
 Your saved game stays on your device until you delete it or clear app or browser data. In the main menu, open Settings («Настройки»), Game data («Данные игры») and Delete save («Удалить сохранение»). Confirm to reset progress, stars and settings on that device.
 
 On Android you can also clear app storage in system settings or uninstall the game. In the browser version, clear the game’s local site data. Kerey has no server copy to restore.
 
-Children and advertising
-Families can play together. This version has no advertising or ad SDKs. We do not profile children or track their behavior. The game does not require a child's age or personal details.
+Google data retention and controls
+Deleting your save resets only game data. It does not delete information Google has already received. Retention periods vary by data type and purpose. When Google offers privacy choices, open «Настройки» → «Данные игры» and choose «Параметры рекламы».
 
-A parent or legal guardian should contact us if a child needs help. Please leave children's personal details out of emails.
+See how Google processes information from partners at https://policies.google.com/technologies/partner-sites. For retention and deletion, see https://policies.google.com/technologies/retention. Manage your account data at https://myaccount.google.com/data-and-privacy.
 
 Support and contact
 If you choose to email Kerey, we receive your email address, message and any attachments you include. Gmail processes the message so we can respond. The game itself never sends email or attaches any data.
@@ -34,7 +46,7 @@ We keep correspondence while handling your request and then delete it unless the
 meldydeveloper@gmail.com
 
 Policy updates
-If our data practices change, including before we add advertising services, Kerey will update this policy in the game and on this page. The date at the top shows when the current version took effect.
+If our data practices change, Kerey will update this page and the text in the game. The effective date appears at the top.
 
 About this website
 You can read this policy offline in the game. When you visit the website, the hosting service receives technical request information, including your IP address and browser details, to deliver and protect the page. We add no ads or analytics to the page. Your game save is never sent here.
