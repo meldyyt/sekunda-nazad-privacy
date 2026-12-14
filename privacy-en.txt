@@ -1,0 +1,40 @@
+Privacy Policy · Секунда назад · Kerey
+
+Effective 14 December 2026
+
+The game works offline. Your progress and settings stay on your device. The game sends no data to the developer or other companies.
+
+Which game this covers
+This policy covers «Секунда назад» (A Second Ago), a game by Kerey for Android, and its standalone browser version. The current version has no sign-up, accounts, chat or in-app purchases.
+
+What stays on your device
+To let you continue, the game saves your level, whether you have started playing, your best results and the stars you earn. It also remembers your sound, music and reduced motion settings.
+
+The game stores these details in local app or browser storage. Moves in the current attempt and the information needed to replay it stay in memory during play. They are never uploaded. Only saved progress and preferences remain after a restart.
+
+Collection and sharing
+The game does not collect or send personal data off your device. It does not ask for your name, address, contacts, photos, location, camera or microphone. It uses no analytics, trackers, advertising ID or third-party crash reporting.
+
+Game data is never sold. The Android app has no internet permission. The game files and this policy are bundled in the app. Google Play, your operating system and browser handle their own data under their respective policies.
+
+Retention and deletion
+Your saved game stays on your device until you delete it or clear app or browser data. In the main menu, open Settings («Настройки»), Game data («Данные игры») and Delete save («Удалить сохранение»). Confirm to reset progress, stars and settings on that device.
+
+On Android you can also clear app storage in system settings or uninstall the game. In the browser version, clear the game’s local site data. Kerey has no server copy to restore.
+
+Children and advertising
+Families can play together. This version has no advertising or ad SDKs. We do not profile children or track their behavior. The game does not require a child's age or personal details.
+
+A parent or legal guardian should contact us if a child needs help. Please leave children's personal details out of emails.
+
+Support and contact
+If you choose to email Kerey, we receive your email address, message and any attachments you include. Gmail processes the message so we can respond. The game itself never sends email or attaches any data.
+
+We keep correspondence while handling your request and then delete it unless the law requires longer storage. For privacy questions or a request to delete correspondence, contact us from the same address you used to write to us.
+meldydeveloper@gmail.com
+
+Policy updates
+If our data practices change, including before we add advertising services, Kerey will update this policy in the game and on this page. The date at the top shows when the current version took effect.
+
+About this website
+You can read this policy offline in the game. When you visit the website, the hosting service receives technical request information, including your IP address and browser details, to deliver and protect the page. We add no ads or analytics to the page. Your game save is never sent here.
